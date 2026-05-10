@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Các Phương Pháp Xâm Lấn Tối Thiểu Trong Điều Trị Ung Thư Hiện Nay — ThS BSCKII Đinh Trọng Toàn</title>
+<meta name="description" content="Báo cáo chuyên đề tại Cần Thơ, ngày 14/06/2025 — Tổng quan các phương pháp điều trị ung thư ít xâm lấn: can thiệp cục bộ, cấy hạt phóng xạ, sóng cao tần, dao Nano, dao lạnh, miễn dịch tế bào và Đông Tây y kết hợp." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0e1726;
+    --ink-soft:#27384f;
+    --muted:#5a6a7e;
+    --line:#e3e9f1;
+    --bg:#f6f7f9;
+    --paper:#ffffff;
+    --brand:#0d6e6e;
+    --brand-soft:#e6f3f1;
+    --brand-deep:#073e3e;
+    --accent:#c8553d;
+    --gold:#b08642;
+    --good:#1b7a5a;
+    --bad:#a8453b;
+    --shadow: 0 1px 2px rgba(14,23,38,.04), 0 12px 30px -12px rgba(14,23,38,.10);
+    --radius: 14px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:'Be Vietnam Pro', system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 600px at 80% -10%, #d8ece8 0%, transparent 60%),
+      radial-gradient(900px 500px at -10% 10%, #eef1ee 0%, transparent 55%),
+      var(--bg);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  a{color:var(--brand-deep);text-decoration:none;border-bottom:1px solid rgba(7,62,62,.25)}
+  a:hover{color:var(--accent);border-color:currentColor}
+
+  /* Layout ---------------------------------------------------------- */
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header.site{
+    position:sticky;top:0;z-index:30;
+    backdrop-filter: saturate(140%) blur(10px);
+    background:rgba(255,255,255,.78);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:18px;padding:14px 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink)}
+  .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+  .nav nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+  .nav nav a{
+    font-size:13.5px;color:var(--ink-soft);border:0;padding:8px 12px;border-radius:999px;
+  }
+  .nav nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+
+  /* Hero ------------------------------------------------------------ */
+  .hero{padding:72px 0 56px;position:relative;overflow:hidden}
+  .hero .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:6px 14px;border-radius:999px;background:var(--brand-soft);
+    color:var(--brand-deep);font-weight:600;font-size:13px;letter-spacing:.04em;
+    text-transform:uppercase;
+  }
+  .hero h1{
+    font-family:'Fraunces', Georgia, serif;
+    font-weight:600;
+    font-size: clamp(34px, 5.4vw, 60px);
+    line-height:1.05;
+    letter-spacing:-.01em;
+    margin:18px 0 14px;
+  }
+  .hero h1 em{font-style:italic;color:var(--brand)}
+  .hero .lede{
+    font-size:clamp(16px,1.6vw,19px);color:var(--ink-soft);max-width:760px;margin:0
+  }
+  .hero .meta{
+    display:flex;flex-wrap:wrap;gap:18px;margin-top:28px;
+    color:var(--muted);font-size:14.5px
+  }
+  .hero .meta b{color:var(--ink)}
+  .hero .meta .pill{
+    padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line)
+  }
+  .hero .toc{
+    margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;
+  }
+  .hero .toc a{
+    display:flex;align-items:center;gap:10px;
+    background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:12px 14px;color:var(--ink-soft);font-size:14px;font-weight:500;
+  }
+  .hero .toc a:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px)}
+  .hero .toc a span.n{
+    font-family:'Fraunces',serif;color:var(--brand);font-weight:600;
+    width:26px;height:26px;display:grid;place-items:center;
+    border-radius:50%;background:var(--brand-soft);font-size:13px;
+  }
+
+  /* Section --------------------------------------------------------- */
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  section:first-of-type{border-top:0}
+  .section-head{display:flex;align-items:baseline;gap:18px;margin-bottom:28px;flex-wrap:wrap}
+  .section-head .num{
+    font-family:'Fraunces',serif;font-weight:500;
+    color:var(--brand);font-size:18px;letter-spacing:.05em
+  }
+  .section-head h2{
+    font-family:'Fraunces',serif;font-weight:600;
+    font-size:clamp(28px,3.6vw,40px);
+    margin:0;line-height:1.15;letter-spacing:-.005em;color:var(--ink)
+  }
+  .section-head p.kicker{margin:0;color:var(--muted);font-size:15px;flex:1;min-width:240px}
+
+  .prose p{margin:0 0 14px;color:var(--ink-soft);font-size:16.5px}
+  .prose strong{color:var(--ink)}
+  .lead{font-size:18px;color:var(--ink)}
+
+  /* Cards ----------------------------------------------------------- */
+  .card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 26px;box-shadow:var(--shadow);
+  }
+  .grid{display:grid;gap:18px}
+  .grid.cols-2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .grid.cols-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+
+  .card h3{
+    font-family:'Fraunces',serif;font-weight:600;font-size:22px;margin:0 0 8px;color:var(--ink)
+  }
+  .card .tag{
+    display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;
+    text-transform:uppercase;color:var(--brand-deep);
+    background:var(--brand-soft);padding:4px 10px;border-radius:999px;margin-bottom:14px
+  }
+
+  /* Pros / Cons ----------------------------------------------------- */
+  .pc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+  @media (max-width:560px){.pc{grid-template-columns:1fr}}
+  .pc .pros, .pc .cons{
+    border-radius:12px;padding:16px 18px;border:1px solid var(--line)
+  }
+  .pc .pros{background:#f1f8f4;border-color:#d6ead9}
+  .pc .cons{background:#fbf2ee;border-color:#eed7cd}
+  .pc h4{
+    font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin:0 0 8px;
+    display:flex;align-items:center;gap:8px
+  }
+  .pc .pros h4{color:var(--good)}
+  .pc .cons h4{color:var(--bad)}
+  .pc h4 svg{width:14px;height:14px}
+  .pc ul{margin:0;padding-left:18px;color:var(--ink-soft);font-size:14.5px}
+  .pc ul li{margin:4px 0}
+
+  /* Principles ------------------------------------------------------ */
+  .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .principle{
+    background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:18px 20px;display:flex;gap:14px;align-items:flex-start
+  }
+  .principle .ix{
+    width:36px;height:36px;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,#0d6e6e,#1aa37b);
+    color:#fff;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:600
+  }
+  .principle h4{margin:0 0 4px;font-size:15.5px;color:var(--ink);font-weight:600}
+  .principle p{margin:0;color:var(--muted);font-size:14px}
+
+  /* Quote ---------------------------------------------------------- */
+  .quote{
+    background:linear-gradient(180deg,#0a4f4f 0%,#073e3e 100%);
+    color:#eaf6f3;border-radius:18px;padding:42px 44px;position:relative;overflow:hidden
+  }
+  .quote::before{
+    content:"”";position:absolute;font-family:'Fraunces',serif;font-size:280px;line-height:1;
+    top:-60px;right:-10px;color:rgba(255,255,255,.06)
+  }
+  .quote .en{font-style:italic;font-family:'Fraunces',serif;font-size:22px;line-height:1.45;color:#cfeae3}
+  .quote .vi{font-family:'Fraunces',serif;font-weight:500;font-size:26px;line-height:1.4;margin-top:18px}
+  .quote .src{margin-top:18px;font-size:13px;letter-spacing:.04em;color:#9ec9c2;text-transform:uppercase}
+
+  /* Conventional table -------------------------------------------- */
+  .conv{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .conv .card .icon{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    color:#fff;background:#0d6e6e;font-size:20px;margin-bottom:10px
+  }
+  .conv .card.surgery .icon{background:#0d6e6e}
+  .conv .card.chemo .icon{background:#7a4ec3}
+  .conv .card.radio .icon{background:#c8553d}
+
+  /* Method detail -------------------------------------------------- */
+  .method{padding:30px 30px}
+  .method header{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+  .method header .num{
+    font-family:'Fraunces',serif;color:var(--brand);font-weight:600;font-size:14px;
+    background:var(--brand-soft);padding:4px 10px;border-radius:999px
+  }
+  .method h3{margin:0;font-family:'Fraunces',serif;font-size:26px;font-weight:600}
+  .method .desc{color:var(--ink-soft);font-size:16px;margin:6px 0 0}
+
+  .keypts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:18px}
+  .keypts .kp{
+    background:var(--brand-soft);border-radius:10px;padding:12px 14px;
+    color:var(--brand-deep);font-weight:600;font-size:14px;display:flex;gap:10px;align-items:flex-start
+  }
+  .keypts .kp svg{flex:none;margin-top:2px}
+
+  .indication{
+    margin-top:18px;padding:14px 16px;border-radius:10px;background:#fbf7ed;
+    border:1px solid #ecdfbe;font-size:14.5px;color:#5a4a16
+  }
+  .indication b{color:#3a3008}
+
+  /* Steps ---------------------------------------------------------- */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+  .step{
+    background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:18px 18px 16px;position:relative
+  }
+  .step .n{
+    position:absolute;top:-14px;left:18px;
+    width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:600;font-size:14px;
+    box-shadow:0 6px 14px -4px rgba(13,110,110,.55)
+  }
+  .step h5{margin:6px 0 6px;font-size:15px;color:var(--ink)}
+  .step p{margin:0;color:var(--muted);font-size:14px}
+
+  /* Spec strip ----------------------------------------------------- */
+  .spec{
+    margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff
+  }
+  .spec div{padding:14px 16px;border-right:1px solid var(--line)}
+  .spec div:last-child{border-right:0}
+  .spec .l{font-size:11.5px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+  .spec .v{font-family:'Fraunces',serif;font-size:18px;color:var(--ink);font-weight:600;margin-top:4px}
+
+  /* Cell-types ----------------------------------------------------- */
+  .cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .cell{
+    background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;
+    border-left:4px solid var(--brand)
+  }
+  .cell h4{margin:0 0 6px;font-family:'Fraunces',serif;font-size:18px;color:var(--ink)}
+  .cell .lat{font-size:13px;color:var(--muted);font-style:italic;margin-bottom:8px}
+  .cell p{margin:0;color:var(--ink-soft);font-size:14.5px}
+
+  /* East-West list ------------------------------------------------- */
+  .ew{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .ew .item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;
+    display:flex;gap:14px
+  }
+  .ew .item .num{
+    flex:none;width:32px;height:32px;border-radius:50%;
+    background:linear-gradient(135deg,#b08642,#d8a85a);color:#fff;
+    display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:600;font-size:14px
+  }
+  .ew .item h5{margin:0 0 6px;font-size:15.5px;color:var(--ink)}
+  .ew .item p{margin:0;color:var(--ink-soft);font-size:14px}
+
+  /* Conclusion ----------------------------------------------------- */
+  .concl{
+    background:linear-gradient(180deg,#fffaf2 0%,#fff5e6 100%);
+    border:1px solid #f1e1bf;border-radius:18px;padding:34px 38px
+  }
+  .concl ol{margin:0;padding-left:22px}
+  .concl li{margin:10px 0;font-size:16.5px;color:var(--ink-soft)}
+  .concl li::marker{color:var(--gold);font-weight:700}
+
+  /* Author --------------------------------------------------------- */
+  .author{
+    display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;
+  }
+  .author .avatar{
+    width:96px;height:96px;border-radius:50%;
+    background:linear-gradient(135deg,#0d6e6e,#1aa37b);
+    color:#fff;display:grid;place-items:center;
+    font-family:'Fraunces',serif;font-size:32px;font-weight:600
+  }
+  .author h3{margin:0 0 4px;font-family:'Fraunces',serif;font-size:22px}
+  .author .role{color:var(--brand-deep);font-weight:600;font-size:14px}
+  .author ul{margin:10px 0 0;padding-left:18px;color:var(--ink-soft);font-size:14.5px}
+  .author ul li{margin:3px 0}
+  .author .contact{margin-top:14px;display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+  .author .contact span{color:var(--muted)}
+  @media (max-width:560px){
+    .author{grid-template-columns:1fr}
+    .author .avatar{margin:0 auto}
+  }
+
+  footer.site{
+    border-top:1px solid var(--line);padding:34px 0 50px;color:var(--muted);
+    font-size:13.5px;text-align:center
+  }
+  footer.site p{margin:6px 0}
+
+  /* Video embed ---------------------------------------------------- */
+  .video-wrap{
+    position:relative;background:#000;border-radius:18px;overflow:hidden;
+    box-shadow:0 30px 60px -20px rgba(7,62,62,.35), 0 1px 2px rgba(0,0,0,.1);
+    border:1px solid var(--line);
+    aspect-ratio: 16/9;
+  }
+  .video-wrap iframe{
+    position:absolute;inset:0;width:100%;height:100%;border:0
+  }
+  .video-meta{
+    margin-top:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+    color:var(--muted);font-size:13.5px
+  }
+  .video-meta a{
+    border:1px solid var(--line);padding:6px 12px;border-radius:999px;
+    color:var(--ink-soft);font-weight:500
+  }
+  .video-meta a:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+
+  /* Animations ----------------------------------------------------- */
+  @media (prefers-reduced-motion:no-preference){
+    .reveal{opacity:0;transform:translateY(12px);transition:opacity .7s ease, transform .7s ease}
+    .reveal.in{opacity:1;transform:none}
+  }
+  ::selection{background:#0d6e6e;color:#fff}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="brand"><span class="dot"></span> Báo cáo chuyên đề</div>
+    <nav>
+      <a href="#video">Phóng sự</a>
+      <a href="#tong-quan">Tổng quan</a>
+      <a href="#nguyen-tac">Nguyên tắc</a>
+      <a href="#truyen-thong">Phương pháp truyền thống</a>
+      <a href="#it-xam-lan">Ít xâm lấn</a>
+      <a href="#ket-luan">Kết luận</a>
+      <a href="#tac-gia">Tác giả</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 2v20M2 12h20"/></svg>
+        Cantho City • Tháng 6, 2025
+      </div>
+      <h1>Các phương pháp <em>xâm lấn tối thiểu</em><br/>trong điều trị ung thư hiện nay</h1>
+      <p class="lede">Tổng hợp các kỹ thuật điều trị tiên tiến — can thiệp cục bộ, cấy hạt phóng xạ, sóng cao tần, dao Nano, dao lạnh, miễn dịch tế bào và Đông Tây y kết hợp — giúp bệnh nhân lựa chọn phác đồ tối ưu nhất với tổn thương mô lành thấp nhất.</p>
+
+      <div class="meta">
+        <span class="pill"><b>ThS BSCKII Đinh Trọng Toàn</b></span>
+        <span class="pill">Cần Thơ, ngày 14 tháng 6 năm 2025</span>
+        <span class="pill">Phòng khám Chuyên khoa Ung thư Stamford</span>
+      </div>
+
+      <div class="toc">
+        <a href="#video"><span class="n">▶</span> Phóng sự truyền hình</a>
+        <a href="#tong-quan"><span class="n">01</span> Ung thư là gì?</a>
+        <a href="#nguyen-tac"><span class="n">02</span> Nguyên tắc điều trị</a>
+        <a href="#truyen-thong"><span class="n">03</span> Phẫu thuật • Hoá • Xạ</a>
+        <a href="#it-xam-lan"><span class="n">04</span> Phương pháp ít xâm lấn</a>
+        <a href="#mien-dich"><span class="n">05</span> Miễn dịch tế bào</a>
+        <a href="#dong-tay-y"><span class="n">06</span> Đông Tây y kết hợp</a>
+        <a href="#ket-luan"><span class="n">07</span> Kết luận</a>
+        <a href="#tac-gia"><span class="n">08</span> Tác giả</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section id="video">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="num">▶ Phóng sự</span>
+        <h2>Truyền hình đưa tin về buổi báo cáo</h2>
+        <p class="kicker">Bản tin truyền hình giới thiệu chuyên đề và phần trình bày của BS CKII Đinh Trọng Toàn tại Cần Thơ.</p>
+      </div>
+
+      <div class="video-wrap reveal">
+        <iframe
+          src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1885492256189950&show_text=false&autoplay=false"
+          allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy"
+          title="Phóng sự truyền hình về buổi báo cáo các phương pháp xâm lấn tối thiểu trong điều trị ung thư"
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+
+      <div class="video-meta reveal">
+        <span>Nguồn: Bản tin truyền hình · Facebook</span>
+        <a href="https://www.facebook.com/watch/?v=1885492256189950" target="_blank" rel="noopener">Mở trên Facebook ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="tong-quan">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="num">01 / Tổng quan</span>
+        <h2>Ung thư là gì?</h2>
+        <p class="kicker">Khái niệm cơ bản và phân loại các nhóm bệnh ung thư phổ biến nhất hiện nay.</p>
+      </div>
+
+      <div class="grid cols-2 reveal">
+        <div class="card prose">
+          <span class="tag">Định nghĩa</span>
+          <p>Ung thư là tập hợp của một nhóm các <strong>tế bào phân chia không kiểm soát</strong>, phát triển bất thường và có khả năng <strong>xâm nhập, phá hủy các mô cơ thể bình thường</strong>.</p>
+          <p>Bình thường, mỗi tế bào trong cơ thể có chức năng cụ thể và tuổi thọ cố định, luôn “chết tế bào theo lập trình” một cách trật tự.</p>
+        </div>
+        <div class="card prose">
+          <span class="tag">Phân loại</span>
+          <p>Hiện nay có <strong>trên 100 bệnh ung thư</strong> phát triển từ các mô cơ quan khác nhau:</p>
+          <p><strong>1. Ung thư đặc</strong> — tế bào ung thư tập trung thành khối u đặc ác tính: phổi, gan, vú, dạ dày, cổ tử cung, xương, hạch…</p>
+          <p><strong>2. Ung thư lỏng</strong> — tế bào máu từ tủy xương phát triển thành ung thư.</p>
+        </div>
+      </div>
+
+      <div class="quote reveal" style="margin-top:28px">
+        <p class="en">“Cancer is no longer a death sentence: if detected early, many cancers are treatable and five-year survival rates can now exceed 90%.”</p>
+        <p class="vi">“Ung thư không còn là án tử nếu được phát hiện sớm — nhiều ung thư đã chữa trị được và tỉ lệ sống còn 5 năm có thể cao hơn 90%.”</p>
+        <p class="src">— The Cell editorial team · Volume 187, Issue 7, March 2024</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPLES -->
+  <section id="nguyen-tac">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="num">02 / Nguyên tắc</span>
+        <h2>Sáu nguyên tắc điều trị</h2>
+        <p class="kicker">Tuân thủ nguyên tắc điều trị là yếu tố sống còn để đạt hiệu quả cao nhất cho bệnh nhân.</p>
+      </div>
+
+      <div class="principles reveal">
+        <div class="principle"><div class="ix">①</div><div><h4>Cá thể hoá</h4><p>Phác đồ riêng cho từng bệnh nhân</p></div></div>
+        <div class="principle"><div class="ix">②</div><div><h4>Phối hợp nhiều phương pháp</h4><p>Đa mô thức điều trị</p></div></div>
+        <div class="principle"><div class="ix">③</div><div><h4>Phối hợp nhiều chuyên khoa</h4><p>Đội ngũ liên chuyên khoa</p></div></div>
+        <div class="principle"><div class="ix">④</div><div><h4>Điều trị triệu chứng</h4><p>Kiểm soát triệu chứng đi kèm</p></div></div>
+        <div class="principle"><div class="ix">⑤</div><div><h4>Nuôi dưỡng</h4><p>Dinh dưỡng nâng cao thể trạng</p></div></div>
+        <div class="principle"><div class="ix">⑥</div><div><h4>Chăm sóc giảm nhẹ</h4><p>Đồng hành toàn diện cùng bệnh nhân</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONVENTIONAL -->
+  <section id="truyen-thong">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="num">03 / Truyền thống</span>
+        <h2>Phẫu thuật, Hoá trị, Xạ trị</h2>
+        <p class="kicker">Ba trụ cột kinh điển — mỗi phương pháp có ưu điểm và giới hạn riêng cần cân nhắc kỹ lưỡng.</p>
+      </div>
+
+      <div class="conv reveal">
+        <div class="card surgery">
+          <div class="icon">✚</div>
+          <h3>Phẫu thuật</h3>
+          <div class="pc">
+            <div class="pros">
+              <h4>Ưu điểm</h4>
+              <ul>
+                <li>Thực hiện được tại các BV trung tâm lớn</li>
+                <li>Điều trị triệt để khi phát hiện sớm</li>
+              </ul>
+            </div>
+            <div class="cons">
+              <h4>Nhược điểm</h4>
+              <ul>
+                <li>Cắt bỏ rất nhiều mô lành</li>
+                <li>Chống chỉ định với bệnh nền, người lớn tuổi</li>
+                <li>Một số bệnh nhân từ chối phẫu thuật</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="card chemo">
+          <div class="icon">℞</div>
+          <h3>Hoá trị</h3>
+          <div class="pc">
+            <div class="pros">
+              <h4>Ưu điểm</h4>
+              <ul>
+                <li>Thực hiện cho nhiều bệnh nhân</li>
+                <li>Có nhiều phác đồ chọn lựa</li>
+              </ul>
+            </div>
+            <div class="cons">
+              <h4>Nhược điểm</h4>
+              <ul>
+                <li>Mô lành và toàn cơ thể đều bị ảnh hưởng</li>
+                <li>Liều thuốc tập trung vào khối u và mô lành như nhau</li>
+                <li>Tác dụng phụ: nôn ói, rụng tóc, thiếu máu…</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="card radio">
+          <div class="icon">☢</div>
+          <h3>Xạ trị</h3>
+          <div class="pc">
+            <div class="pros">
+              <h4>Ưu điểm</h4>
+              <ul>
+                <li>Thực hiện cho nhiều bệnh nhân</li>
+                <li>Đa dạng máy: coban, gia tốc, dao Gamma…</li>
+              </ul>
+            </div>
+            <div class="cons">
+              <h4>Nhược điểm</h4>
+              <ul>
+                <li>Trang bị tốn kém, chỉ ở BV CK tuyến cuối</li>
+                <li>Tổn thương mô lành trên đường chiếu của tia xạ</li>
+                <li>Tác dụng phụ: nôn ói, rụng tóc, thiếu máu…</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MINIMALLY INVASIVE -->
+  <section id="it-xam-lan">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="num">04 / Ít xâm lấn</span>
+        <h2>Các phương pháp xâm lấn tối thiểu</h2>
+        <p class="kicker">Tổn thương mô lành ít nhất, hồi phục nhanh, mở ra lựa chọn cho bệnh nhân không phù hợp với phẫu thuật truyền thống.</p>
+      </div>
+
+      <!-- 1: Local interventional -->
+      <div class="card method reveal" style="margin-bottom:18px">
+        <header>
+          <span class="num">PHƯƠNG PHÁP 01</span>
+        </header>
+        <h3>Liệu pháp can thiệp cục bộ</h3>
+        <p class="desc">Thực hiện qua hệ thống chụp DSA — chỉ rạch một vết nhỏ <b>1–2 mm</b>, đưa thiết bị chuyên dụng tới nhánh động mạch nuôi khối u, truyền thuốc kháng ung thư trực tiếp và thuyên tắc động mạch khiến khối u bị “nhiễm độc” và “bỏ đói” đến chết hoàn toàn.</p>
+
+        <div class="keypts">
+          <div class="kp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Chính xác — thuốc đến trực tiếp khối u</div>
+          <div class="kp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Nồng độ cao gấp 10–16 lần truyền tĩnh mạch</div>
+          <div class="kp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Vết thương nhỏ, ít tác dụng phụ</div>
+          <div class="kp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Khó tái phát và di căn</div>
+        </div>
+
+        <div class="indication"><b>Chỉ định:</b> các khối u đặc — gan, phổi, vú, đại tràng, cổ tử cung, vòm họng, tuyến giáp, tuyến tiền liệt, dạ dày…</div>
+      </div>
+
+      <!-- 2: 3D radioactive seed -->
+      <div class="card method reveal" style="margin-bottom:18px">
+        <header><span class="num">PHƯƠNG PHÁP 02</span></header>
+        <h3>Cấy hạt phóng xạ — Khuôn in 3D</h3>
+        <p class="desc">Phương pháp mới đưa hạt phóng xạ trực tiếp vào bên trong khối u, tạo tia xạ tại chỗ có chính xác rất cao để tiêu diệt khối u mà không gây tổn thương mô lành xung quanh.</p>
+
+        <div class="pc">
+          <div class="pros">
+            <h4>Ưu điểm</h4>
+            <ul>
+              <li>Ít xâm lấn, chiếu xạ liên tục không gián đoạn</li>
+              <li>Liều xạ trị tại chỗ chính xác rất cao</li>
+              <li>Giảm liều xạ độc hại bệnh nhân phải chịu</li>
+              <li>Không tổn thương mô lành xung quanh</li>
+              <li>Áp dụng được ở vị trí khó, nguy hiểm</li>
+            </ul>
+          </div>
+          <div class="cons">
+            <h4>Hạn chế</h4>
+            <ul>
+              <li>Cần đội ngũ bác sĩ chuyên môn cao, chuyên sâu</li>
+              <li>Yêu cầu trang thiết bị y tế hiện đại</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="spec">
+          <div><div class="l">Kích thước</div><div class="v">0,8 × 4,5 mm</div></div>
+          <div><div class="l">Đồng vị</div><div class="v">I-125</div></div>
+          <div><div class="l">Bán hủy</div><div class="v">59,4 ngày</div></div>
+          <div><div class="l">Hoạt tính</div><div class="v">0,3 – 3 mCi</div></div>
+          <div><div class="l">Năng lượng</div><div class="v">27 – 35 keV</div></div>
+          <div><div class="l">Phạm vi xạ</div><div class="v">Ø 1,7 cm</div></div>
+        </div>
+
+        <h4 style="margin-top:24px;font-family:'Fraunces',serif;font-size:18px;color:var(--ink)">Quy trình thực hiện</h4>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><h5>Lập kế hoạch 3D</h5><p>Chụp CT vùng khối u, dựng hình ảnh 3D, phân bố mạch máu — thần kinh — xương, tính toán số lượng hạt và đường chọc dò.</p></div>
+          <div class="step"><span class="n">2</span><h5>Chuẩn bị</h5><p>Vệ sinh khử trùng, đặt khuôn in 3D cố định lên vị trí chọn trước.</p></div>
+          <div class="step"><span class="n">3</span><h5>Định vị</h5><p>Kiểm tra lại trên CT trùng khớp kế hoạch ban đầu, đưa kim xuyên vào vùng đặt hạt.</p></div>
+          <div class="step"><span class="n">4</span><h5>Đặt hạt</h5><p>Đặt đủ số hạt theo mô hình vào đúng vị trí — kết thúc thủ thuật.</p></div>
+        </div>
+      </div>
+
+      <!-- 3: RFA -->
+      <div class="card method reveal" style="margin-bottom:18px">
+        <header><span class="num">PHƯƠNG PHÁP 03</span></header>
+        <h3>Liệu pháp sóng cao tần (RFA)</h3>
+        <p class="desc">Đốt u bằng sóng cao tần — dùng nhiệt nóng thông qua hệ thống tạo năng lượng nhằm “luộc chín” khối u. Sóng siêu cao tần SHF có tần số <b>1–30 GHz</b>.</p>
+
+        <div class="spec">
+          <div><div class="l">Định vị</div><div class="v">Siêu âm hoặc CT</div></div>
+          <div><div class="l">Nhiệt độ đốt</div><div class="v">60 – 80 °C</div></div>
+          <div><div class="l">Thời gian đốt</div><div class="v">3 – 10 phút</div></div>
+          <div><div class="l">Phạm vi đốt</div><div class="v">> Khối u 1 cm</div></div>
+        </div>
+
+        <div class="pc">
+          <div class="pros">
+            <h4>Ưu điểm</h4>
+            <ul>
+              <li>Chỉ định cho mọi khối u đặc, mọi giai đoạn</li>
+              <li>Áp dụng cho bệnh nhân có chống chỉ định phẫu thuật</li>
+              <li>Phù hợp bệnh nhân có bệnh nền hoặc từ chối mổ</li>
+              <li>Ít xâm lấn, nhanh hồi phục</li>
+            </ul>
+          </div>
+          <div class="cons">
+            <h4>Nhược điểm</h4>
+            <ul>
+              <li>Trang bị tốn kém, cần nhân lực chuyên khoa sâu</li>
+              <li>Chưa nằm trong danh mục BHYT thường quy</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4: Nano knife -->
+      <div class="card method reveal" style="margin-bottom:18px">
+        <header><span class="num">PHƯƠNG PHÁP 04</span></header>
+        <h3>Dao Nano</h3>
+        <p class="desc">Tiêu hủy khối u <strong>không dùng nhiệt</strong> — bảo toàn mạch máu, thần kinh và các bộ phận quan trọng khu vực điều trị.</p>
+
+        <div class="keypts">
+          <div class="kp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Thời gian thực hiện ngắn</div>
+          <div class="kp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Bảo toàn mạch máu, thần kinh</div>
+          <div class="kp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Tiêu hủy khối u không dùng nhiệt</div>
+          <div class="kp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Điều trị triệt để, bảo tồn mô lành</div>
+          <div class="kp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Tế bào lành nhanh thay thế tế bào chết</div>
+          <div class="kp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Tăng cường sức đề kháng</div>
+        </div>
+
+        <h4 style="margin-top:24px;font-family:'Fraunces',serif;font-size:18px;color:var(--ink)">Các phương pháp triệt đốt bằng dao Nano</h4>
+        <div class="steps" style="margin-top:18px">
+          <div class="step"><span class="n">A</span><h5>Phẫu thuật triệt đốt nội soi</h5><p>Tiếp cận khối u qua nội soi với độ chính xác cao.</p></div>
+          <div class="step"><span class="n">B</span><h5>Triệt đốt Nano qua da</h5><p>Tiếp cận xuyên da, ít xâm lấn, hồi phục nhanh.</p></div>
+          <div class="step"><span class="n">C</span><h5>Triệt đốt Nano qua nội soi hỗ trợ</h5><p>Kết hợp định vị nội soi để tăng độ chính xác.</p></div>
+        </div>
+      </div>
+
+      <!-- 5: Cryoablation -->
+      <div class="card method reveal" style="margin-bottom:18px">
+        <header><span class="num">PHƯƠNG PHÁP 05</span></header>
+        <h3>Liệu pháp Dao lạnh</h3>
+        <p class="desc">Được FDA phê duyệt từ tháng 5/1998, đạt chứng nhận ISO 9001 và CE của Liên minh châu Âu. Nguyên lý: truyền khí <b>Argon</b> làm đông lạnh tổ chức khối u thành quả cầu băng ở <b>-165°C</b>, sau đó truyền khí <b>Heli</b> tăng nhiệt đột ngột lên 20–40°C, làm vỡ khối cầu băng — phá vỡ mô khối u do yếu tố vật lý mà <strong>không ảnh hưởng mô lành xung quanh</strong>.</p>
+
+        <div class="spec">
+          <div><div class="l">Khí làm lạnh</div><div class="v">Argon</div></div>
+          <div><div class="l">Nhiệt độ</div><div class="v">−165 °C</div></div>
+          <div><div class="l">Khí làm tan</div><div class="v">Heli</div></div>
+          <div><div class="l">Tan ở</div><div class="v">20 – 40 °C</div></div>
+        </div>
+
+        <div class="pc">
+          <div class="pros">
+            <h4>Ưu điểm</h4>
+            <ul>
+              <li>Tỉ lệ thành công cao, ít tác dụng phụ</li>
+              <li>Chảy máu ít, vết thương nhỏ</li>
+              <li>Chỉ định cho hầu hết các khối u đặc</li>
+              <li>Có thể độc lập hoặc kết hợp hoá–xạ trị, phẫu thuật</li>
+              <li>Kết quả thấy ngay, có thể điều trị lặp lại</li>
+              <li>Ít tái phát, chi phí thấp</li>
+            </ul>
+          </div>
+          <div class="cons">
+            <h4>Lưu ý</h4>
+            <ul>
+              <li>Cần định vị bằng CT chính xác</li>
+              <li>Yêu cầu kỹ thuật và thiết bị chuyên dụng</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMMUNOTHERAPY -->
+  <section id="mien-dich">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="num">05 / Miễn dịch</span>
+        <h2>Liệu pháp miễn dịch tế bào</h2>
+        <p class="kicker">Kích hoạt cơ chế miễn dịch chống khối u của chính cơ thể — “chủ động chống ung thư” lâu dài.</p>
+      </div>
+
+      <div class="card prose reveal">
+        <p class="lead">Miễn dịch tế bào (<i>cell-mediated immunity</i>) là một phần quan trọng của hệ miễn dịch, trong đó các tế bào — đặc biệt là <strong>Lympho T</strong> — trực tiếp tiêu diệt các tác nhân gây bệnh xâm nhập vào cơ thể.</p>
+        <p>Liệu pháp này được chỉ định cho rất nhiều loại bệnh: ung thư (phổi, vú, não, đại tràng, gan, máu…), bệnh tự miễn (viêm khớp dạng thấp, đa xơ cứng, lupus ban đỏ hệ thống), rối loạn suy giảm miễn dịch và các bệnh nhiễm trùng kháng thuốc.</p>
+      </div>
+
+      <div class="pc reveal" style="margin-top:18px">
+        <div class="pros">
+          <h4>Ưu điểm</h4>
+          <ul>
+            <li>Tăng sức miễn dịch, chống ung thư chủ động</li>
+            <li>Phân biệt và tiêu diệt tế bào ung thư với độ chính xác cao</li>
+            <li>Ngăn chặn lây lan, tái phát và di căn</li>
+            <li>Bổ sung thiếu sót của phương pháp truyền thống</li>
+            <li>Kết hợp tốt với can thiệp mạch, dao đông lạnh, đông y</li>
+            <li>Trị liệu bằng tế bào tự thân — tính an toàn cao</li>
+            <li>Ít gặp biến chứng</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Nhược điểm</h4>
+          <ul>
+            <li>Mang tính cá nhân hoá — đáp ứng từng cá thể khác nhau</li>
+            <li>Có phản ứng thuốc</li>
+            <li>Tác dụng phụ: mệt mỏi giống cúm, nổi ban…</li>
+            <li>Tác dụng chậm</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="font-family:'Fraunces',serif;font-size:24px;margin:36px 0 18px;color:var(--ink)">Các loại tế bào miễn dịch</h3>
+      <div class="cells reveal">
+        <div class="cell">
+          <h4>Tế bào DC</h4>
+          <div class="lat">Dendritic cell — Tế bào đuôi gai, tế bào tua</div>
+          <p>Là tế bào “Radar” có thể quét tìm tế bào ung thư, gửi tín hiệu cho lympho T tới tiêu diệt. Chiết xuất, nuôi cấy và truyền trở lại cơ thể bệnh nhân để gia tăng số lượng “radar trinh sát”.</p>
+        </div>
+        <div class="cell">
+          <h4>Tế bào CTL</h4>
+          <div class="lat">Cytotoxic T lymphocyte — Tế bào T gây độc / sát thủ</div>
+          <p>Tế bào lympho T có chức năng tiêu diệt các tế bào nhiễm trùng, tế bào K hoặc các tế bào bị tổn thương khác.</p>
+        </div>
+        <div class="cell">
+          <h4>Tế bào NK</h4>
+          <div class="lat">Natural Killer — Tế bào sát thủ tự nhiên</div>
+          <p>Chiếm 15% tổng tế bào miễn dịch trong máu. Hoạt tính kháng u mạnh nhất trong cơ thể người — tiết perforin và yếu tố hoại tử khối u, phá huỷ tế bào K nhanh chóng mà không cần các tế bào miễn dịch khác.</p>
+        </div>
+        <div class="cell">
+          <h4>Tế bào γδT</h4>
+          <div class="lat">Tế bào miễn dịch đặc hiệu</div>
+          <p>Phân bố ở các tổ chức da và niêm mạc. Đồng thời có công năng của vaccine DC và TB NK — sát thương khối u đặc hiệu và phi đặc hiệu. Chiếm dưới 5% tổng TB T nên cần nuôi số lượng lớn.</p>
+        </div>
+        <div class="cell">
+          <h4>Tế bào CD3AK</h4>
+          <div class="lat">Lympho T kích hoạt bởi CD3 và IL-2</div>
+          <p>Tiết cytokine hoà tan giúp tiêu diệt TB K. Khả năng nhân bản mạnh trong phòng lab — điều trị nhiều loại K, đặc biệt liên quan virus: K vòm hầu, K cổ tử cung, K gan…</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EAST-WEST -->
+  <section id="dong-tay-y">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="num">06 / Đông Tây y</span>
+        <h2>Liệu pháp Đông Tây y kết hợp</h2>
+        <p class="kicker">Sự phối hợp nhuần nhuyễn giữa hiểu biết hàng ngàn năm của Đông y và kỹ thuật hiện đại của Tây y.</p>
+      </div>
+
+      <div class="card prose reveal">
+        <p>Phương pháp giúp các thuốc bổ <b>an toàn đi khắp cơ thể</b>, khoanh vùng và bao vây tế bào ung thư, tấn công lưu lượng khí độc nhưng không làm tổn thương mô lành — hạn chế tác dụng phụ do Tây y gây ra. Điều trị giảm nhẹ triệu chứng giúp bệnh nhân nâng cao thể trạng và chất lượng cuộc sống.</p>
+      </div>
+
+      <div class="pc reveal" style="margin-top:18px">
+        <div class="pros">
+          <h4>Ưu điểm</h4>
+          <ul>
+            <li>Không tổn thương do tia xạ, không di chứng sau xạ trị</li>
+            <li>Không phẫu thuật, không gây thương tổn cơ thể</li>
+            <li>Không bị nhờn thuốc, giảm nguy cơ tái phát và di căn</li>
+            <li>Chống ung thư diện rộng, chỉ định nhiều loại bệnh</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Chỉ định</h4>
+          <ul>
+            <li>UT vùng phụ khoa, đầu mặt cổ</li>
+            <li>Vùng bụng, ngực</li>
+            <li>Khối u lympho, u cơ – mỡ – mạch máu</li>
+            <li>Trong toàn bộ quá trình điều trị và phục hồi</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="font-family:'Fraunces',serif;font-size:24px;margin:36px 0 18px;color:var(--ink)">Sáu liệu pháp Đông Tây y kết hợp</h3>
+      <div class="ew reveal">
+        <div class="item"><div class="num">1</div><div><h5>Liệu pháp duy trì</h5><p>Điều tiết tổng thể cơ thể, khống chế phát triển khối u. Bài thuốc Đông y tăng cường khí huyết, hướng tới mục đích “sống khoẻ mặc khối u tồn tại”.</p></div></div>
+        <div class="item"><div class="num">2</div><div><h5>Thẩm thấu có định hướng</h5><p>Dùng nhiệt nóng và phân tử nhỏ thúc đẩy thuốc ngấm qua da, kích thích huyệt đạo, hành khí hoạt huyết — ức chế tăng trưởng khối u và tăng miễn dịch.</p></div></div>
+        <div class="item"><div class="num">3</div><div><h5>Phun sương nóng lạnh</h5><p>Dung dịch hoặc bột thảo dược cực mịn được đưa qua đường hô hấp hoặc xịt cục bộ — thẩm thấu sâu vào da, đạt hiệu quả điều trị cao.</p></div></div>
+        <div class="item"><div class="num">4</div><div><h5>Sóng điện từ</h5><p>Nhiệt lượng và tác dụng điện ly thúc đẩy tuần hoàn máu, đào thải độc tố. Khối u dễ nóng lên, khả năng tản nhiệt kém — dễ hoại tử do sốc nhiệt.</p></div></div>
+        <div class="item"><div class="num">5</div><div><h5>Đắp thuốc thảo dược</h5><p>Giảm đau và hạn chế tác dụng phụ điều trị K — qua kinh mạch, huyệt vị tăng tác dụng thuốc, kích thích khối u tan rã, teo nhỏ.</p></div></div>
+        <div class="item"><div class="num">6</div><div><h5>Liệu pháp ẩm thực (dược thiện)</h5><p>Kết hợp các vị thuốc Đông y trong ăn uống. Căn cứ thể tạng từng người — tăng cường dinh dưỡng, bổ sung nguyên khí và sức đề kháng.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section id="ket-luan">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="num">07 / Kết luận</span>
+        <h2>Bệnh nhân là trung tâm</h2>
+        <p class="kicker">Tinh thần làm việc tập thể giữa bác sĩ, điều dưỡng, bệnh nhân và người thân là điều kiện tiên quyết cho thành công.</p>
+      </div>
+
+      <div class="concl reveal">
+        <ol>
+          <li>Tuân thủ <strong>nguyên tắc điều trị</strong> là nguyên tắc sống còn để đạt hiệu quả điều trị cao nhất cho bệnh nhân.</li>
+          <li>Tuỳ theo từng người bệnh cụ thể và thực tế của tuyến bệnh viện, bác sĩ chọn lựa <strong>phương pháp tối ưu nhất</strong> cho bệnh nhân.</li>
+          <li>Các phương pháp điều trị <strong>ít xâm lấn</strong> là một trong những phương pháp bổ trợ tốt — giúp có cách nhìn tổng thể, phù hợp với điều kiện kinh tế và thực tế đang có nhằm đạt hiệu quả cao nhất.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHOR -->
+  <section id="tac-gia">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="num">08 / Tác giả</span>
+        <h2>Về báo cáo viên</h2>
+      </div>
+      <div class="author reveal">
+        <div class="avatar">ĐT</div>
+        <div>
+          <h3>BS CKII Đinh Trọng Toàn</h3>
+          <div class="role">St. Stamford · Phòng khám Chuyên khoa Ung thư Stamford</div>
+          <ul>
+            <li>Bác sĩ đào tạo Học viện Quân y · 1978 – 1984</li>
+            <li>Thạc sĩ chuyên ngành Ung bướu — Đại học Y Dược TP. HCM · 2003 – 2005</li>
+            <li>Bác sĩ CKII Khoa Học viện Quân Y · 2015</li>
+            <li>Thư ký Hội đồng thuốc ung thư — Bệnh viện Phạm Ngọc Thạch</li>
+            <li>Hiện là Cố vấn chuyên môn — Phòng khám Chuyên khoa Ung thư Stamford</li>
+          </ul>
+          <div class="contact">
+            <span>✉ <a href="mailto:dinhtoandr@gmail.com">dinhtoandr@gmail.com</a></span>
+            <span>☎ 0909 647 556</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Báo cáo chuyên đề tại Cần Thơ • 14 tháng 6 năm 2025</p>
+    <p>“Cá thể hoá — Phối hợp đa mô thức — Bệnh nhân là trung tâm”</p>
+  </div>
+</footer>
+
+<script>
+  // Reveal-on-scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if(id.length > 1){
+        const el = document.querySelector(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+      }
+    });
+  });
+</script>
+</body>
+</html>
